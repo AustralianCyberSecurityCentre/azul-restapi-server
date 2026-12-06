@@ -119,7 +119,7 @@ wheels = [
 
 [[package]]
 name = "azul-alerter"
-version = "14.0.16"
+version = "14.0.18"
 source = { registry = "https://devpi.acsc.internal/azul/stable/" }
 dependencies = [
     { name = "azul-bedrock" },
@@ -131,7 +131,7 @@ dependencies = [
     { name = "redis" },
 ]
 wheels = [
-    { url = "https://devpi.acsc.internal/azul/stable/+f/659/b8768d1f2c42d/azul_alerter-14.0.16-py3-none-any.whl", hash = "sha256:659b8768d1f2c42d8f54b7daeef161febc6df0a03181516c1123b53327727dd2" },
+    { url = "https://devpi.acsc.internal/azul/stable/+f/5ec/bb98b141ebf37/azul_alerter-14.0.18-py3-none-any.whl", hash = "sha256:5ecbb98b141ebf37470a253ff2d89a3be5ce4464ec77b2f3d55f075f55bba443" },
 ]
 
 [[package]]
@@ -302,7 +302,7 @@ wheels = [
 
 [[package]]
 name = "azul-security"
-version = "14.0.12"
+version = "14.0.14"
 source = { registry = "https://devpi.acsc.internal/azul/stable/" }
 dependencies = [
     { name = "azul-bedrock" },
@@ -313,7 +313,7 @@ dependencies = [
     { name = "pydantic-settings" },
 ]
 wheels = [
-    { url = "https://devpi.acsc.internal/azul/stable/+f/17d/3bf8d47ae3fd3/azul_security-14.0.12-py3-none-any.whl", hash = "sha256:17d3bf8d47ae3fd3c726a7364c5a7330d1d2cef1cf8c71750277f8ada55165b1" },
+    { url = "https://devpi.acsc.internal/azul/stable/+f/0f3/4270484e1caa5/azul_security-14.0.14-py3-none-any.whl", hash = "sha256:0f34270484e1caa55d67d996ff97adf1db863b569f0036af0a2a732d16307b3b" },
 ]
 
 [[package]]
@@ -1067,10 +1067,10 @@ wheels = [
 
 [[package]]
 name = "malpz"
-version = "14.0.13"
+version = "14.0.15"
 source = { registry = "https://devpi.acsc.internal/azul/stable/" }
 wheels = [
-    { url = "https://devpi.acsc.internal/azul/stable/+f/d77/e4180632f532b/malpz-14.0.13-py3-none-any.whl", hash = "sha256:d77e4180632f532b180ac67ab964cead00e2a81c1320c9e01b14fe8bf8374789" },
+    { url = "https://devpi.acsc.internal/azul/stable/+f/439/0f53f58d3d8e5/malpz-14.0.15-py3-none-any.whl", hash = "sha256:4390f53f58d3d8e5588dbd808be7d284b2707f534f6b573a447cf1c39cda508d" },
 ]
 
 [[package]]
