@@ -162,7 +162,7 @@ wheels = [
 
 [[package]]
 name = "azul-metastore"
-version = "14.0.26"
+version = "14.0.29"
 source = { registry = "https://devpi.acsc.internal/azul/stable/" }
 dependencies = [
     { name = "azul-bedrock" },
@@ -187,7 +187,7 @@ dependencies = [
     { name = "xxhash" },
 ]
 wheels = [
-    { url = "https://devpi.acsc.internal/azul/stable/+f/772/946524cade4dc/azul_metastore-14.0.26-py3-none-any.whl", hash = "sha256:772946524cade4dcc3408ada13f1e7e6e720e3bf929e610b56cf4e5233d14ebc" },
+    { url = "https://devpi.acsc.internal/azul/stable/+f/d90/2481c27f2a28e/azul_metastore-14.0.29-py3-none-any.whl", hash = "sha256:d902481c27f2a28e9ec61d3b5edfd2884a49709a77e206f930564af4571b9ccd" },
 ]
 
 [[package]]
