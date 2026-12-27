@@ -162,7 +162,7 @@ wheels = [
 
 [[package]]
 name = "azul-metastore"
-version = "14.0.29"
+version = "14.0.31"
 source = { registry = "https://devpi.acsc.internal/azul/stable/" }
 dependencies = [
     { name = "azul-bedrock" },
@@ -187,7 +187,7 @@ dependencies = [
     { name = "xxhash" },
 ]
 wheels = [
-    { url = "https://devpi.acsc.internal/azul/stable/+f/d90/2481c27f2a28e/azul_metastore-14.0.29-py3-none-any.whl", hash = "sha256:d902481c27f2a28e9ec61d3b5edfd2884a49709a77e206f930564af4571b9ccd" },
+    { url = "https://devpi.acsc.internal/azul/stable/+f/452/518021c0b6ba9/azul_metastore-14.0.31-py3-none-any.whl", hash = "sha256:452518021c0b6ba98ac887f23ef0dd00770decbc1a0f0536a028d637b1e9e3be" },
 ]
 
 [[package]]
@@ -1085,10 +1085,10 @@ wheels = [
 
 [[package]]
 name = "malpz"
-version = "14.0.19"
+version = "14.0.21"
 source = { registry = "https://devpi.acsc.internal/azul/stable/" }
 wheels = [
-    { url = "https://devpi.acsc.internal/azul/stable/+f/638/5d187ec131a91/malpz-14.0.19-py3-none-any.whl", hash = "sha256:6385d187ec131a918e95b48ae1fb71b4c6fd1b2697f8f8ebf9f9feea15c915d8" },
+    { url = "https://devpi.acsc.internal/azul/stable/+f/87a/01c342cdf77c9/malpz-14.0.21-py3-none-any.whl", hash = "sha256:87a01c342cdf77c90f7ce355db9ad79025b53c0ce77ada74580da77f1e0f28ef" },
 ]
 
 [[package]]
